@@ -37,4 +37,5 @@ We are currently using trial licenses for the BBS Servers in our end-to-end inte
   - Click through the default setup options
   - You'll need to click through to acquire a trial license by logging into an atlassian account and generating a license key, the wizard will walk you through this
 14. Update the repo secret SSH_KEY to contain the contents of the SSH certificate pem file downloaded earlier.
-15. Run a CI workflow to make sure everything works.
+15. Update the secret in 1password called CLI E2E BBS SSH Key
+16. Run a CI workflow to make sure everything works.
