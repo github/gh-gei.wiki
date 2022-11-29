@@ -36,3 +36,5 @@ We are currently using trial licenses for the BBS Servers in our end-to-end inte
 13. Fire up a browser and navigate to your BBS server (e.g. http://e2e-bbs-8-5-0-linux-2204.eastus.cloudapp.azure.com:7990)
   - Click through the default setup options
   - You'll need to click through to acquire a trial license by logging into an atlassian account and generating a license key, the wizard will walk you through this
+14. Update the repo secret SSH_KEY to contain the contents of the SSH certificate pem file downloaded earlier.
+15. Run a CI workflow to make sure everything works.
